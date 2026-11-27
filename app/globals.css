@@ -141,3 +141,5 @@ main { max-width: 1080px; margin: 0 auto; padding: 14px 12px 50px; }
   background: color-mix(in srgb, var(--accent) 12%, white); color: var(--accent); font-weight: 700; font-size: 14px;
 }
 .trbtn:disabled { opacity: .6; }
+
+a.ditem { color: inherit; text-decoration: none; }

@@ -360,6 +360,14 @@ export default function Home() {
             </button>
             {s.sources.map((x) => {
               const st = cache[`${s.key}|`]?.sources?.find((y) => y.id === x.id);
+              if (x.linkOnly)
+                return (
+                  <a key={x.id} className="ditem" href={x.linkOnly} target="_blank" rel="noopener noreferrer">
+                    <Logo id={x.id} size={26} />
+                    <span>{x.name}</span>
+                    <small>↗</small>
+                  </a>
+                );
               return (
                 <button key={x.id} className={"ditem" + (source === x.id && tab === s.key ? " on" : "")} onClick={() => pick(s.key, x.id)}>
                   <Logo id={x.id} size={26} />
